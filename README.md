@@ -3,7 +3,7 @@
 <!-- [![GPG key](https://github.com/voblaproj/voblaproj/blob/main/gpg.svg)](https://gitlab.com/voblaproj.gpg) -->
 
 [![GPG key - E2CE ABE8 7BB3 62A0 990F 3FF3 718D 3663 D210 FE30](https://img.shields.io/badge/GPG_key-E2CE_ABE8_7BB3_62A0_990F_3FF3_718D_3663_D210_FE30-blue)](https://gitlab.com/voblaproj.gpg)
-[![site badge](https://img.shields.io/badge/site-voblaproj.ru-black)](https://voblaproj.ru/?utm_from=github&utm_medium=sitebadge&utm_campaign=profile-readme)
+[![site badge](https://img.shields.io/badge/site-voblaproj.ru-black)](https://voblaproj.ru/)
 
 <!--
 **voblaproj/voblaproj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
